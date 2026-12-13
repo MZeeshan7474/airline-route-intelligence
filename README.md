@@ -17,6 +17,33 @@ An interactive research companion for carrier–route–month passenger traffic 
   </a>
 </p>
 
+## Selected published research figures
+
+Seven original figures from the [published article](https://doi.org/10.1007/s44163-026-02300-1), showing the actual BTS research findings rather than synthetic simulation outputs.
+
+<p align="center"><a href="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig1_HTML.png"><img src="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig1_HTML.png" alt="Figure 1: Monthly passenger traffic" width="85%"></a></p>
+<p align="center"><strong>Figure 1.</strong> Monthly passenger traffic.</p>
+
+<p align="center"><a href="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig3_HTML.png"><img src="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig3_HTML.png" alt="Figure 3: Training-only feature importance" width="85%"></a></p>
+<p align="center"><strong>Figure 3.</strong> Training-only feature importance.</p>
+
+<p align="center"><a href="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig4_HTML.png"><img src="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig4_HTML.png" alt="Figure 4: Out-of-sample model comparison" width="85%"></a></p>
+<p align="center"><strong>Figure 4.</strong> Out-of-sample model comparison.</p>
+
+<p align="center"><a href="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig5_HTML.png"><img src="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig5_HTML.png" alt="Figure 5: Actual and predicted traffic across six directional routes" width="85%"></a></p>
+<p align="center"><strong>Figure 5.</strong> Actual and predicted traffic across six directional routes.</p>
+
+<p align="center"><a href="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig7_HTML.png"><img src="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig7_HTML.png" alt="Figure 7: Actual and predicted load factor" width="85%"></a></p>
+<p align="center"><strong>Figure 7.</strong> Actual and predicted load factor.</p>
+
+<p align="center"><a href="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig8_HTML.png"><img src="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig8_HTML.png" alt="Figure 8: Utilization-state confusion matrix" width="85%"></a></p>
+<p align="center"><strong>Figure 8.</strong> Utilization-state confusion matrix. Legacy axis labels correspond to low, moderate and high utilization.</p>
+
+<p align="center"><a href="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig14_HTML.png"><img src="https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44163-026-02300-1/MediaObjects/44163_2026_2300_Fig14_HTML.png" alt="Figure 14: Common-sample multi-horizon evaluation" width="85%"></a></p>
+<p align="center"><strong>Figure 14.</strong> Common-sample multi-horizon evaluation.</p>
+
+*Source: Younas, M.Z. and Younas, M.R. (2026), Discover Artificial Intelligence, 6, 1660. [DOI: 10.1007/s44163-026-02300-1](https://doi.org/10.1007/s44163-026-02300-1). Original images reproduced without modification under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Images are hosted by Springer Nature; select a figure to view it at full size.*
+
 ## Interactive features
 
 - Animated network of 12 directional routes with three synthetic competing carriers.
@@ -25,7 +52,7 @@ An interactive research companion for carrier–route–month passenger traffic 
 - Next-month seat scenario and utilization screening, with 90% and 95% synthetic prediction intervals.
 - Historical replay, persistence and seasonal benchmark comparisons.
 - Co-airport market-share and concentration illustrations.
-- Interactive published-results modules and a gallery of all 14 original publication figures.
+- Interactive published-results modules.
 
 The standalone HTML uses synthetic monthly route records, a separately trained XGBoost model, and synthetic chronological calibration/test data. It is not the original BTS-trained model. Published results are displayed separately. Next-month scenario seats are used only for arithmetic utilization screening, not as a predictor. The map is schematic.
 
@@ -49,25 +76,6 @@ The standalone HTML uses synthetic monthly route records, a separately trained X
 | Nominal 95% interval empirical coverage | 94.79% |
 
 The framework forecasts realized passenger traffic conditional on continued route operation, not unconstrained demand. Capacity is the dominant additional predictor family; competition offers smaller task-specific gains. Prediction intervals exhibit segment-specific calibration differences.
-
-## Original published figures
-
-The simulation's figure gallery displays Figures 1–14 from the open-access article, unchanged, with source links and attribution under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The images are served by Springer Nature and require internet access. The synthetic forecast engine runs independently without a network connection.
-
-- [Figure 1: Monthly passenger traffic](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/1)
-- [Figure 2: Forecasting framework](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/2)
-- [Figure 3: Feature importance](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/3)
-- [Figure 4: Model comparison](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/4)
-- [Figure 5: Route-level forecasts](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/5)
-- [Figure 6: Forecast horizons](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/6)
-- [Figure 7: Load-factor forecasts](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/7)
-- [Figure 8: Utilization confusion matrix](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/8)
-- [Figure 9: Error by utilization group](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/9)
-- [Figure 10: Forecast timing sensitivity](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/10)
-- [Figure 11: Route continuity](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/11)
-- [Figure 12: Threshold sensitivity](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/12)
-- [Figure 13: Rolling-origin backtesting](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/13)
-- [Figure 14: Common-sample horizon analysis](https://link.springer.com/article/10.1007/s44163-026-02300-1/figures/14)
 
 ## Repository contents
 
@@ -96,4 +104,4 @@ The training script generates reproducible synthetic records (seed 42), fits a 1
 
 Younas, M.Z., Younas, M.R. Capacity and competition aware machine learning for airline route passenger traffic forecasting and operational decision support. *Discov Artif Intell* **6**, 1660 (2026). [https://doi.org/10.1007/s44163-026-02300-1](https://doi.org/10.1007/s44163-026-02300-1)
 
-Published October 27, 2026. Article licensed under CC BY 4.0. Original published figures are displayed unchanged; the interactive interface and synthetic model are independent research companion materials.
+Published October 27, 2026. Article licensed under CC BY 4.0. The seven selected published figures are displayed unchanged in this README; the interactive interface and synthetic model are independent research companion materials.
