@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the original published article when referencing this research demonstration."
+title: "Capacity and competition aware machine learning for airline route passenger traffic forecasting and operational decision support"
+authors:
+  - family-names: Younas
+    given-names: Muhammad Zeeshan
+  - family-names: Younas
+    given-names: Muhammad Rizwan
+preferred-citation:
+  type: article
+  title: "Capacity and competition aware machine learning for airline route passenger traffic forecasting and operational decision support"
+  authors:
+    - family-names: Younas
+      given-names: Muhammad Zeeshan
+    - family-names: Younas
+      given-names: Muhammad Rizwan
+  journal: "Discover Artificial Intelligence"
+  volume: 6
+  year: 2026
+  doi: 10.1007/s44163-026-02300-1
