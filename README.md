@@ -105,5 +105,3 @@ The training script generates reproducible synthetic records (seed 42), fits a 1
 Younas, M.Z., Younas, M.R. Capacity and competition aware machine learning for airline route passenger traffic forecasting and operational decision support. *Discov Artif Intell* **6**, 1660 (2026).
 
 **Paper link (DOI):** [https://doi.org/10.1007/s44163-026-02300-1](https://doi.org/10.1007/s44163-026-02300-1)
-
-Published October 27, 2026. Article licensed under CC BY 4.0. The seven selected published figures are displayed unchanged in this README; the interactive interface and synthetic model are independent research companion materials.
